@@ -73,6 +73,9 @@ The interactive dashboard makes it easier to explore business performance and su
 
 **Project Files**
 The repository contains the following project files:
+- [Download Excel Workbook](Superstore_Sales_Analysis_Dashboard.xlsx)
+- [View Dashboard PDF](Superstore_Sales_Dashboard.pdf)
+- [View Dashboard Screenshot](Dashboard_Screenshot.png)
 
 Superstore_Sales_Dashboard.xlsx – Excel workbook containing the cleaned data, PivotTables, analysis, and interactive dashboard.
 Superstore_Sales_Dashboard.pdf – PDF version of the dashboard.
