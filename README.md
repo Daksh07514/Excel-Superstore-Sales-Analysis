@@ -59,7 +59,7 @@ Identification of top-performing and loss-making sub-categories.
 **Profitability**: Differences in profit across regions and customer segments were comparatively less pronounced than differences in sales.
 
 **Interactive Dashboard**
-
+![Superstore Sales Dashboard](Dashboard_Screenshot.png)
 The dashboard includes:-
 KPI cards displaying Total Sales, Total Profit, Total Orders, and Returned Line-Item Rate.
 Six interactive charts covering different aspects of business performance.
